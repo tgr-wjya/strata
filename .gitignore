@@ -1,0 +1,15 @@
+# Local index & benchmark corpora
+.strata.db
+.strata.db-*
+.bench-corpora/
+
+# Compiled binaries
+/strata
+/bin/
+*.exe
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

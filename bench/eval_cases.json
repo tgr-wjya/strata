@@ -1,0 +1,122 @@
+[
+  {
+    "corpus": "eips",
+    "query": "base fee burn gas market",
+    "expected_doc": "eip-1559",
+    "expected_deps": ["eip-2718", "eip-2930"]
+  },
+  {
+    "corpus": "eips",
+    "query": "account abstraction EOA set code",
+    "expected_doc": "eip-7702",
+    "expected_deps": ["eip-2718"]
+  },
+  {
+    "corpus": "eips",
+    "query": "shard blob transactions",
+    "expected_doc": "eip-4844",
+    "expected_deps": []
+  },
+  {
+    "corpus": "eips",
+    "query": "beacon block root in the EVM",
+    "expected_doc": "eip-4788",
+    "expected_deps": ["eip-1559"]
+  },
+  {
+    "corpus": "eips",
+    "query": "optional access lists transaction",
+    "expected_doc": "eip-2930",
+    "expected_deps": ["eip-2718", "eip-2929"]
+  },
+  {
+    "corpus": "eips",
+    "query": "typed transaction envelope",
+    "expected_doc": "eip-2718",
+    "expected_deps": []
+  },
+  {
+    "corpus": "eips",
+    "query": "transient storage opcodes TLOAD TSTORE",
+    "expected_doc": "eip-1153",
+    "expected_deps": ["eip-3529"]
+  },
+  {
+    "corpus": "eips",
+    "query": "warm COINBASE gas cost",
+    "expected_doc": "eip-3651",
+    "expected_deps": ["eip-2929"]
+  },
+  {
+    "corpus": "eips",
+    "query": "PUSH0 instruction",
+    "expected_doc": "eip-3855",
+    "expected_deps": []
+  },
+  {
+    "corpus": "eips",
+    "query": "MCOPY memory copying instruction",
+    "expected_doc": "eip-5656",
+    "expected_deps": []
+  },
+  {
+    "corpus": "eips",
+    "query": "SELFDESTRUCT only in same transaction",
+    "expected_doc": "eip-6780",
+    "expected_deps": []
+  },
+  {
+    "corpus": "eips",
+    "query": "execution layer triggerable withdrawals",
+    "expected_doc": "eip-7002",
+    "expected_deps": []
+  },
+  {
+    "corpus": "eips",
+    "query": "increase MAX_EFFECTIVE_BALANCE",
+    "expected_doc": "eip-7251",
+    "expected_deps": []
+  },
+  {
+    "corpus": "eips",
+    "query": "precompile BLS12-381 curve operations",
+    "expected_doc": "eip-2537",
+    "expected_deps": []
+  },
+  {
+    "corpus": "rust-rfcs",
+    "query": "async fn in traits",
+    "expected_doc": "rfc-3185",
+    "expected_deps": []
+  },
+  {
+    "corpus": "rust-rfcs",
+    "query": "async closures",
+    "expected_doc": "rfc-3668",
+    "expected_deps": []
+  },
+  {
+    "corpus": "rust-rfcs",
+    "query": "non-lexical lifetimes",
+    "expected_doc": "rfc-2094",
+    "expected_deps": []
+  },
+  {
+    "corpus": "rust-rfcs",
+    "query": "async await syntax",
+    "expected_doc": "rfc-2394",
+    "expected_deps": []
+  },
+  {
+    "corpus": "rust-rfcs",
+    "query": "return position impl trait in traits",
+    "expected_doc": "rfc-3425",
+    "expected_deps": []
+  },
+  {
+    "corpus": "rust-rfcs",
+    "query": "const generics",
+    "expected_doc": "rfc-2000",
+    "expected_deps": []
+  }
+]
